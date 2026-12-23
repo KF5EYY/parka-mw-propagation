@@ -1,11 +1,11 @@
 {
   "from": "2026-10-17T00:00:00Z",
-  "to": "2026-12-23T03:30:00Z",
-  "slots": 3224,
-  "stored_total": 3224,
-  "complete": 2610,
-  "partial": 614,
+  "to": "2026-12-23T10:30:00Z",
+  "slots": 3238,
+  "stored_total": 3238,
+  "complete": 2625,
+  "partial": 613,
   "unavailable": 0,
-  "latest": "2026-12-23T03:30:00Z",
+  "latest": "2026-12-23T10:30:00Z",
   "source_errors": []
 }
