@@ -1,11 +1,13 @@
 {
   "from": "2026-10-17T00:00:00Z",
-  "to": "2026-12-24T22:30:00Z",
-  "slots": 3310,
-  "stored_total": 3310,
-  "complete": 2697,
+  "to": "2026-12-25T03:00:00Z",
+  "slots": 3319,
+  "stored_total": 3319,
+  "complete": 2706,
   "partial": 613,
   "unavailable": 0,
-  "latest": "2026-12-24T22:30:00Z",
-  "source_errors": []
+  "latest": "2026-12-25T03:00:00Z",
+  "source_errors": [
+    "SWPC recent Kp: Expecting value: line 1 column 4328 (char 4327)"
+  ]
 }
