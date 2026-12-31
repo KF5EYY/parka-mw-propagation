@@ -1,13 +1,13 @@
 {
-  "collected_at": "2026-12-31T17:00:00Z",
+  "collected_at": "2026-12-31T22:30:00Z",
   "kp": "",
   "kp_at": "",
-  "wind_kms": 670.04,
-  "wind_at": "2026-12-31T17:00:00Z",
-  "bz_nt": -3.21,
-  "bz_at": "2026-12-31T17:00:00Z",
-  "protons_pfu": 0.399,
-  "protons_at": "2026-12-31T17:00:00Z",
+  "wind_kms": 669.7,
+  "wind_at": "2026-12-31T22:30:00Z",
+  "bz_nt": -0.82,
+  "bz_at": "2026-12-31T22:30:00Z",
+  "protons_pfu": 0.284,
+  "protons_at": "2026-12-31T22:30:00Z",
   "quality": "partial",
   "errors": "Missing: kp"
 }
