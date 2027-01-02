@@ -1,12 +1,12 @@
 {
   "from": "2026-10-17T00:00:00Z",
-  "to": "2027-01-02T01:30:00Z",
-  "slots": 3700,
-  "stored_total": 3700,
-  "complete": 3084,
-  "partial": 616,
+  "to": "2027-01-02T08:00:00Z",
+  "slots": 3713,
+  "stored_total": 3713,
+  "complete": 3096,
+  "partial": 617,
   "unavailable": 0,
-  "latest": "2027-01-02T01:30:00Z",
+  "latest": "2027-01-02T08:00:00Z",
   "source_errors": [
     "GFZ historical Kp: <urlopen error timed out>"
   ]
